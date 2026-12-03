@@ -1,0 +1,6 @@
+{
+  "name": "Fitness Freaks Portal",
+  "description": "Gym membership, monthly fee tracking, automated email reminders, WhatsApp queue, Daily Close, and weekly reporting for Fitness Freaks (DHA EME Sector, Lahore).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

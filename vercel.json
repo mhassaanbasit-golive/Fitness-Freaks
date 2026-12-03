@@ -1,0 +1,27 @@
+{
+  "functions": {
+    "api/index.ts": {
+      "maxDuration": 60
+    }
+  },
+  "rewrites": [
+    {
+      "source": "/api/(.*)",
+      "destination": "/api"
+    },
+    {
+      "source": "/((?!assets/|manifest\\.webmanifest|sw\\.js|icon\\.svg|apple-touch-icon\\.png|pwa-.*\\.png|.*\\..*).*)",
+      "destination": "/index.html"
+    }
+  ],
+  "crons": [
+    {
+      "path": "/api/cron/daily",
+      "schedule": "0 4 * * *"
+    },
+    {
+      "path": "/api/cron/weekly",
+      "schedule": "0 16 * * 0"
+    }
+  ]
+}

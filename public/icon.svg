@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <rect width="512" height="512" rx="112" fill="#070707"/>
+  <defs>
+    <linearGradient id="fire" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FF8A1F"/>
+      <stop offset="50%" stop-color="#FF5A1F"/>
+      <stop offset="100%" stop-color="#B3240B"/>
+    </linearGradient>
+  </defs>
+  <rect x="96" y="340" width="20" height="76" rx="10" fill="url(#fire)" opacity="0.55"/>
+  <rect x="132" y="308" width="20" height="108" rx="10" fill="url(#fire)" opacity="0.72"/>
+  <rect x="168" y="280" width="20" height="136" rx="10" fill="url(#fire)" opacity="0.9"/>
+  <rect x="324" y="280" width="20" height="136" rx="10" fill="url(#fire)" opacity="0.9"/>
+  <rect x="360" y="308" width="20" height="108" rx="10" fill="url(#fire)" opacity="0.72"/>
+  <rect x="396" y="340" width="20" height="76" rx="10" fill="url(#fire)" opacity="0.55"/>
+  <path d="M124 128H244V168H166V198H228V236H166V296H124V128Z" fill="#E6FF3F"/>
+  <path d="M268 128H388V168H310V198H372V236H310V296H268V128Z" fill="#F4F4F0"/>
+</svg>
